@@ -98,7 +98,7 @@ npm run dev
 
 | Integrante | Responsabilidade |
 |---|---|
-| Nome | Backend |
+| caua santos | Backend |
 | Nome | Frontend |
 | Nome | Banco de dados |
 
