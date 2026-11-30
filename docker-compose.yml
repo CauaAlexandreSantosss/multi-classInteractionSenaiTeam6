@@ -1,0 +1,19 @@
+# Sobe o PostgreSQL local. Se o grupo escolher SQL Server, trocar o serviço.
+# Uso: copie .env.example para .env e rode `docker compose up -d`
+services:
+  db:
+    image: postgres:16
+    container_name: senaiflix-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DB_NAME:-senaiflix}
+      POSTGRES_USER: ${DB_USER:-postgres}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-change_me}
+    ports:
+      - "${DB_PORT:-5432}:5432"
+    volumes:
+      - senaiflix_data:/var/lib/postgresql/data
+      - ./database/scripts:/docker-entrypoint-initdb.d:ro
+
+volumes:
+  senaiflix_data:
