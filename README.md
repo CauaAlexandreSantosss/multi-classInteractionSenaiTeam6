@@ -99,6 +99,7 @@ npm run dev
 | Integrante | Responsabilidade |
 |---|---|
 | caua santos | Backend |
+| Vinícius Mendes | Backend |
 | Nome | Frontend |
 | Nome | Banco de dados |
 

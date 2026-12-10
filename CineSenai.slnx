@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/backend/">
+    <Project Path="backend/CineSenai.API/CineSenai.API.csproj" />
+  </Folder>
+</Solution>
+
