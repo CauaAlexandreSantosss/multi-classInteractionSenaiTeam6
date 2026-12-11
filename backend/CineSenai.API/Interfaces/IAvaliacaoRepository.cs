@@ -1,19 +1,17 @@
-﻿using API_CINESENAI.Models;
+﻿using API_CINESENAI;
+using API_CINESENAI.Models;
 using SENAIFlix.API.DTO;
-using SENAIFlix.API.Repositories;
 
-namespace SENAIFlix.API.Interfaces
+namespace CineSenai.API.Interfaces
 {
-    public interface IAvaliacaoRepositorycs
+    public interface IAvaliacaoRepository
     {
-        List<AvaliacaoRepository> ListarPorFilmes(Guid filmesId); 
+        List<AvaliacaoRespostaDTO> ListarPorFilmes(Guid filmesId);
 
-        // r - read: devolve todas as avaliacoes de um filme 
         bool FilmeExiste(Guid filmesId);
-        bool UsuarioJaAvaliou (Guid filmesId, Guid usuarioId);
 
-        // Dto criar para cadastrar
-        AvaliacaoRespostaDTO Cadastrar(Avaliacoes avaliacoes);
+        bool UsuarioJaAvaliou(Guid filmesId, Guid usuarioId);
 
+        AvaliacaoRespostaDTO Cadastrar(Avaliacoes avaliacao);
     }
 }

@@ -1,9 +1,9 @@
 ﻿namespace SENAIFlix.API.DTO
 {
-    public class AvaliacaoDTO
+    public class AvaliacaoCadastroDTO
     {
-            public byte Nota {  get; set; }
-            public string? comentario {  get; set; }
+        public byte Nota { get; set; }
+        public string? Comentario { get; set; }
     }
 
     public class AvaliacaoRespostaDTO
