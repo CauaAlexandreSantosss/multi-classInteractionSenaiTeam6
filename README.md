@@ -100,8 +100,12 @@ npm run dev
 |---|---|
 | caua santos | Backend |
 | Vinícius Mendes | Backend |
-| Nome | Frontend |
-| Nome | Banco de dados |
+| Cris | Backend |
+| Ruthben Ferdinand | Backend |
+| Hebert Silva | Frontend |
+| Vitor Araujo | Frontend |
+| Vini Souza | Banco de dados |
+| Vini | Banco de dados |
 
 ## 📄 Licença
 
