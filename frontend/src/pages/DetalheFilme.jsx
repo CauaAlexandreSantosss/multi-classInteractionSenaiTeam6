@@ -1,6 +1,3 @@
-
-
-
 import { useState, useEffect } from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import { api } from '../services/api';
@@ -47,7 +44,7 @@ export const DetalheFilme = () => {
   if (!filme) return null;
 
   return (
-        <div className="container detalhe-container">
+    <div className="container detalhe-container">
       <Link to="/" className="detalhe-back">← Voltar ao catálogo</Link>
 
       <div className="glass detalhe-card">
@@ -65,7 +62,7 @@ export const DetalheFilme = () => {
         <div className="detalhe-info">
           <div>
             <span className="badge badge-primary detalhe-genre-badge">
-              {GENERO_LABELS [filme.genero] || filme.genero}
+              {GENERO_LABELS[filme.genero] || filme.genero}
             </span>
             <h1 className="detalhe-title">{filme.titulo}</h1>
             <p className="detalhe-duration">⏱ {filme.duracaoMinutos} minutos</p>
@@ -92,9 +89,9 @@ export default DetalheFilme;
 
 
 export const FilmeCard = ({ id, titulo, genero, duracaoMinutos, urlPoster, descricao }) => {
-    return (
-        <div className="movie-card glass glass-hover">
-            {/* <div className="movie-poster-wrapper">
+  return (
+    <div className="movie-card glass glass-hover">
+      {/* <div className="movie-poster-wrapper">
                 <img 
                 src={urlPoster} 
                 alt={`Pôster do filme ${titulo}`}
@@ -102,26 +99,26 @@ export const FilmeCard = ({ id, titulo, genero, duracaoMinutos, urlPoster, descr
                 />
             </div> */}
 
-            <div className="movie-poster-wrapper">
-                {urlPoster ? (
-                    <img src={urlPoster} alt={`Pôster do filme ${titulo}`} className="movie-poster" />) : (
-                    <div className="movie-poster-fallback">
-                        <span>{titulo}</span>
-                    </div>
-                )}
-            </div>
+      <div className="movie-poster-wrapper">
+        {urlPoster ? (
+          <img src={urlPoster} alt={`Pôster do filme ${titulo}`} className="movie-poster" />) : (
+          <div className="movie-poster-fallback">
+            <span>{titulo}</span>
+          </div>
+        )}
+      </div>
 
-            <div className="movie-info">
-                <h3 className="movie-title">{titulo}</h3>
-                <span className="badge badge-primary movie-badge">{genero}</span>
-                <p className="movie-description">{descricao}</p>
-                <div className="movie-meta movie-meta--bottom">
-                    <span>{duracaoMinutos} min</span>
-                    <Link to={`/filmes/${id}`} className="movie-details-link">Ver detalhes &gt;</Link>
-                </div>
-
-            </div>
+      <div className="movie-info">
+        <h3 className="movie-title">{titulo}</h3>
+        <span className="badge badge-primary movie-badge">{genero}</span>
+        <p className="movie-description">{descricao}</p>
+        <div className="movie-meta movie-meta--bottom">
+          <span>{duracaoMinutos} min</span>
+          <Link to={`/filmes/${id}`} className="movie-details-link">Ver detalhes &gt;</Link>
         </div>
-    );
+
+      </div>
+    </div>
+  );
 };
 
