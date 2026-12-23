@@ -100,7 +100,7 @@ npm run dev
 |---|---|
 | caua santos | Backend |
 | Vinícius Mendes | Backend |
-| Cris | Backend |
+| Criis Faria | Backend |
 | Ruthben Ferdinand | Backend |
 | Hebert Silva | Frontend |
 | Vitor Araujo | Frontend |
